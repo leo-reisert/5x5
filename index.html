@@ -6,8 +6,10 @@
 <meta name="theme-color" content="#1f4e8c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Knister">
-<title>Knister – Digitaler Block</title>
+<meta name="apple-mobile-web-app-title" content="5x5">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>5x5</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='%231f4e8c'/%3E%3Ccircle cx='20' cy='20' r='6' fill='white'/%3E%3Ccircle cx='44' cy='44' r='6' fill='white'/%3E%3Ccircle cx='32' cy='32' r='6' fill='white'/%3E%3C/svg%3E">
 <style>
   :root {
@@ -56,8 +58,10 @@
   .wrap { max-width: 460px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
 
   header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  h1 { font-size: 1.35rem; margin: 0; letter-spacing: .02em; }
+  h1 { font-size: 1.6rem; margin: 0; letter-spacing: .02em; }
   h1 span { color: var(--blue); }
+  .brand { display: flex; flex-direction: column; line-height: 1.1; }
+  .sub { font-size: .9rem; color: var(--muted); margin-top: 2px; }
   .round { font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 
   .card { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); padding: 12px; }
@@ -176,7 +180,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>Kni<span>ster</span></h1>
+    <div class="brand"><h1>5<span>x</span>5</h1><div class="sub">für Kiara und Leo</div></div>
     <div class="round" id="round">Wurf 1 / 25</div>
   </header>
 
