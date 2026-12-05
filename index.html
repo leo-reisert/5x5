@@ -60,6 +60,8 @@
   header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   h1 { font-size: 1.6rem; margin: 0; letter-spacing: .02em; }
   h1 span { color: var(--blue); }
+  .title { display: flex; align-items: center; gap: 10px; }
+  .logo { height: 66px; width: auto; display: block; filter: drop-shadow(0 2px 4px rgba(0,0,0,.18)); }
   .brand { display: flex; flex-direction: column; line-height: 1.1; }
   .sub { font-size: .9rem; color: var(--muted); margin-top: 2px; }
   .round { font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -180,7 +182,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><h1>5<span>x</span>5</h1><div class="sub">für Kiara und Leo</div></div>
+    <div class="title"><img class="logo" src="logo.png" alt="Kiara und Leo" width="60" height="66"><div class="brand"><h1>5<span>x</span>5</h1><div class="sub">für Kiara und Leo</div></div></div>
     <div class="round" id="round">Wurf 1 / 25</div>
   </header>
 
